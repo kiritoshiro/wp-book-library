@@ -2,7 +2,7 @@
 Contributors: custom
 Tags: books, library, grid, audio, pdf
 Requires at least: 5.8
-Requires PHP: 7.4
+Requires PHP: 8.4
 Stable tag: 2.0.3
 License: GPLv2 or later
 
